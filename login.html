@@ -10,8 +10,8 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
     integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
     crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="login.css">
-  <script src="cadastro-login.js" defer></script>
+  <link rel="stylesheet" href="/css/login.css">
+  <script src="/js/login.js" defer></script>
 </head>
 <body>
   <body>
@@ -109,7 +109,7 @@
       </div>
 
       <div class="area-email">
-        <input type="email" id="email" placeholder="Email" aria-label="E-mail" autocomplete="email">
+        <input type="email" id="email-usuario" placeholder="Email" aria-label="E-mail" autocomplete="email">
       </div>
 
       <div class="area-senha">
@@ -120,6 +120,7 @@
           <a href="#">Esqueceu a senha?</a>
         </div>
       </div>
+      <p id="aviso-log"></p>
 
       <div class="area-botao">
         <button type="submit">Acessar</button>
@@ -129,8 +130,8 @@
   </main>
 
   <script>
-     const palco   = document.getElementById('palco');
-  const email   = document.getElementById('email');
+  const palco   = document.getElementById('palco');
+  const email   = document.getElementById('email-usuario');
   const senha   = document.getElementById('senha');
   const pupilas = document.getElementById('pupilas');
   const exemplo = document.getElementById('exemplo');

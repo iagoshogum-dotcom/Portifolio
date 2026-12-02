@@ -157,6 +157,12 @@ cursor.addEventListener('animationend', (e) => {
 }) 
 
 
+
+
+
+
+
+
 // sistema cadastro
 const formCad = document.getElementById('form') 
 const avisoCad = document.getElementById('aviso-senha') 

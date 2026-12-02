@@ -214,11 +214,17 @@ body{
 }
 .area-titulo h1{ font-family:"Plus Jakarta Sans",sans-serif; font-size:1.5rem; font-weight:800; letter-spacing:-.02em; }
 
-input[type="email"],input[type="usuario"],
+input[type="email"],input[type="text"],
 input[type="password"]{
   width:100%; padding:12px 14px;
   background:var(--fundo); color:var(--texto); border:1px solid var(--borda); border-radius:8px; font:inherit;
 }
+#aviso-senha{
+  font-size:1.0rem; font-family:"Plus Jakarta Sans",sans-serif;
+  text-align:center; 
+  min-height:1.2em;  margin-bottom: 10px;
+}
+
 .area-usuario{
   margin-bottom: 10px;
 }
@@ -285,6 +291,31 @@ button:focus-visible{ outline:2px solid var(--texto); outline-offset:3px; }
   from{ transform:rotate(-12deg); }
   to{   transform:rotate(12deg); }
 }
+/* ---------- estado 5: cadastro feito, esqueleto feliz ---------- */
+.polegar{ display:none; }
+.palpebra{ opacity:0; transition:opacity .25s; }
+
+.palco.feliz .dedos{ display:none; }
+.palco.feliz .polegar{ display:inline; }
+.palco.feliz .palpebra{ opacity:1; }
+
+/* os dois braços para cima (o direito é espelhado, então copia sozinho) */
+.palco.feliz .braco{     transform:rotate(117deg); }
+.palco.feliz .antebraco{ transform:rotate(86deg); }
+
+/* pulinho de alegria + cabeça balançando */
+.palco.feliz .corpo{ animation:pulinho .5s ease-in-out infinite alternate; }
+.palco.feliz .cabeca{ animation:acenar .5s ease-in-out infinite alternate; }
+
+@keyframes pulinho{
+  from{ transform:translateY(0); }
+  to{   transform:translateY(-12px); }
+}
+
+
+
+
+
 @media (max-width:760px){
   body{ grid-template-columns:1fr; }
   .palco{ min-height:0; height:48vh; }
